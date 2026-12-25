@@ -201,8 +201,3 @@ Conduct academic research with appropriate citation and reference management.
 Explain how LLMs operate and identify AI-generated misinformation.
 Apply prompt engineering techniques to improve AI interactions.
 Evaluate ethical risks and advocate for responsible AI governance.
-📌 Conclusion
-
-This programme bridges information literacy, academic research, and artificial intelligence competencies. Through five interconnected modules and practical laboratory activities, learners develop the critical thinking and technical skills necessary to navigate an increasingly AI-driven information environment.
-
-Learn critically. Research responsibly. Use AI ethically.
