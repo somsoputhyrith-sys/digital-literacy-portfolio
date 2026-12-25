@@ -1,8 +1,7 @@
 # digital-literacy-portfolio
 # My Digital Literacy & AI Portfolio
 ## About me 
-My name is Som Soputhyrith
-Study at CADT as a ICT student.
+My name is Som Soputhyrith, study at CADT as a ICT student.
 ## What I learned
 - Information Literacy Essentials
 - How to Research, Citation & Digital Ethics
