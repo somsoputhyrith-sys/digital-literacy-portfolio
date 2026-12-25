@@ -1,6 +1,7 @@
 # digital-literacy-portfolio
 AI & Digital Research Literacy
 Learning Modules, Practical Labs & Activities
+
 📖 Overview
 
 This repository contains five learning modules designed to develop essential skills in information literacy, academic research, artificial intelligence (AI), prompt engineering, and responsible AI use.
@@ -16,7 +17,9 @@ Apply effective research strategies and academic citation practices.
 Understand how Large Language Models (LLMs) work and recognize their limitations.
 Design, evaluate, and improve AI prompts.
 Identify ethical risks, bias, and governance challenges associated with AI systems.
+
 📚 Course Modules & Practical Labs
+
 Module 1: Information Literacy Essentials
 
 Focus: Developing the ability to locate, evaluate, and use information effectively.
@@ -152,6 +155,7 @@ Demonstration	Instructor-led examples and tool demonstrations
 Practical Labs	Hands-on exercises and real-world scenarios
 Critical Reflection	Analysis, discussion, and evaluation
 Learning Outcomes	Demonstration of acquired competencies
+
 🛠️ Tools & Resources
 
 The programme may involve the following tools and platforms:
