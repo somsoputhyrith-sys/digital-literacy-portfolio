@@ -161,36 +161,6 @@ Reference Management: Zotero.
 AI Tools: ChatGPT, Google Gemini, Microsoft Copilot, or other available LLM platforms.
 Documentation: Microsoft Word, Google Docs, and spreadsheets.
 Research Evaluation: CRAAP Test and academic source verification.
-📂 Suggested Repository Structure
-text
-AI-Digital-Research-Literacy/
-│
-├── README.md
-│
-├── 01-Information-Literacy-Essentials/
-│   ├── Learning-Materials/
-│   └── Lab-Boolean-Search-CRAAP/
-│
-├── 02-Research-Citation-Digital-Ethics/
-│   ├── Learning-Materials/
-│   └── Lab-Synthesis-APA-Zotero/
-│
-├── 03-Understanding-LLMs/
-│   ├── Learning-Materials/
-│   └── Lab-Hallucination-Hunt/
-│
-├── 04-Prompt-Engineering/
-│   ├── Learning-Materials/
-│   └── Lab-Prompt-Refinement/
-│
-├── 05-AI-Ethics-Governance/
-│   ├── Learning-Materials/
-│   └── Lab-Recruitment-AI-Bias/
-│
-└── Resources/
-    ├── Templates/
-    ├── Worksheets/
-    └── References/
 
 🏆 Overall Expected Learning Outcomes
 
